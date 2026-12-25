@@ -23,11 +23,112 @@
         "chart_type": "area",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 416680273612.657
+        },
+        {
+          "year": 2001,
+          "value": 380123022300.073
+        },
+        {
+          "year": 2002,
+          "value": 396458419337.842
+        },
+        {
+          "year": 2003,
+          "value": 468438555620.268
+        },
+        {
+          "year": 2004,
+          "value": 615638782188.078
+        },
+        {
+          "year": 2005,
+          "value": 696846821450.184
+        },
+        {
+          "year": 2006,
+          "value": 750088724301.773
+        },
+        {
+          "year": 2007,
+          "value": 856797519039.02
+        },
+        {
+          "year": 2008,
+          "value": 1059117027200.76
+        },
+        {
+          "year": 2009,
+          "value": 932551708295.415
+        },
+        {
+          "year": 2010,
+          "value": 1153968855144.71
+        },
+        {
+          "year": 2011,
+          "value": 1405524996968.24
+        },
+        {
+          "year": 2012,
+          "value": 1556592236033.17
+        },
+        {
+          "year": 2013,
+          "value": 1586486938447.63
+        },
+        {
+          "year": 2014,
+          "value": 1477038228460.06
+        },
+        {
+          "year": 2015,
+          "value": 1362087341120.25
+        },
+        {
+          "year": 2016,
+          "value": 1216532922589.55
+        },
+        {
+          "year": 2017,
+          "value": 1335849267204.09
+        },
+        {
+          "year": 2018,
+          "value": 1439647474653.52
+        },
+        {
+          "year": 2019,
+          "value": 1402937615192.01
+        },
+        {
+          "year": 2020,
+          "value": 1340094962228.95
+        },
+        {
+          "year": 2021,
+          "value": 1567001699419.87
+        },
+        {
+          "year": 2022,
+          "value": 1701141277019.98
+        },
+        {
+          "year": 2023,
+          "value": 1738669924214.89
+        },
+        {
+          "year": 2024,
+          "value": 1759147904508.03
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 1759147904508.03,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "gdp_per_capita_usd": {
       "metadata": {
@@ -42,11 +143,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 21897.3466
+        },
+        {
+          "year": 2001,
+          "value": 19721.3447
+        },
+        {
+          "year": 2002,
+          "value": 20336.1964
+        },
+        {
+          "year": 2003,
+          "value": 23753.6029
+        },
+        {
+          "year": 2004,
+          "value": 30885.836
+        },
+        {
+          "year": 2005,
+          "value": 34536.9584
+        },
+        {
+          "year": 2006,
+          "value": 36677.4227
+        },
+        {
+          "year": 2007,
+          "value": 41137.5585
+        },
+        {
+          "year": 2008,
+          "value": 49842.6801
+        },
+        {
+          "year": 2009,
+          "value": 42991.2699
+        },
+        {
+          "year": 2010,
+          "value": 52377.5395
+        },
+        {
+          "year": 2011,
+          "value": 62915.1068
+        },
+        {
+          "year": 2012,
+          "value": 68471.4027
+        },
+        {
+          "year": 2013,
+          "value": 68595.559
+        },
+        {
+          "year": 2014,
+          "value": 62917.7877
+        },
+        {
+          "year": 2015,
+          "value": 57192.1241
+        },
+        {
+          "year": 2016,
+          "value": 50288.8512
+        },
+        {
+          "year": 2017,
+          "value": 54319.1822
+        },
+        {
+          "year": 2018,
+          "value": 57670.6564
+        },
+        {
+          "year": 2019,
+          "value": 55375.8536
+        },
+        {
+          "year": 2020,
+          "value": 52246.9494
+        },
+        {
+          "year": 2021,
+          "value": 61007.4582
+        },
+        {
+          "year": 2022,
+          "value": 65381.4335
+        },
+        {
+          "year": 2023,
+          "value": 65216.6171
+        },
+        {
+          "year": 2024,
+          "value": 64688.1446
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 64688.1446,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "gdp_growth_annual": {
       "metadata": {
@@ -61,11 +263,112 @@
         "chart_type": "bar",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 3.896
+        },
+        {
+          "year": 2001,
+          "value": 1.9793
+        },
+        {
+          "year": 2002,
+          "value": 4.0112
+        },
+        {
+          "year": 2003,
+          "value": 3.0762
+        },
+        {
+          "year": 2004,
+          "value": 4.165
+        },
+        {
+          "year": 2005,
+          "value": 3.1792
+        },
+        {
+          "year": 2006,
+          "value": 2.8004
+        },
+        {
+          "year": 2007,
+          "value": 3.7835
+        },
+        {
+          "year": 2008,
+          "value": 3.5976
+        },
+        {
+          "year": 2009,
+          "value": 1.9349
+        },
+        {
+          "year": 2010,
+          "value": 2.1747
+        },
+        {
+          "year": 2011,
+          "value": 2.4399
+        },
+        {
+          "year": 2012,
+          "value": 3.978
+        },
+        {
+          "year": 2013,
+          "value": 2.5793
+        },
+        {
+          "year": 2014,
+          "value": 2.6101
+        },
+        {
+          "year": 2015,
+          "value": 2.2513
+        },
+        {
+          "year": 2016,
+          "value": 2.735
+        },
+        {
+          "year": 2017,
+          "value": 2.2262
+        },
+        {
+          "year": 2018,
+          "value": 2.9161
+        },
+        {
+          "year": 2019,
+          "value": 2.0672
+        },
+        {
+          "year": 2020,
+          "value": -0.1108
+        },
+        {
+          "year": 2021,
+          "value": 1.9663
+        },
+        {
+          "year": 2022,
+          "value": 4.2321
+        },
+        {
+          "year": 2023,
+          "value": 3.4792
+        },
+        {
+          "year": 2024,
+          "value": 1.2606
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 1.2606,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "inflation_consumer_prices": {
       "metadata": {
@@ -80,11 +383,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 4.4574
+        },
+        {
+          "year": 2001,
+          "value": 4.4071
+        },
+        {
+          "year": 2002,
+          "value": 2.9816
+        },
+        {
+          "year": 2003,
+          "value": 2.7326
+        },
+        {
+          "year": 2004,
+          "value": 2.3433
+        },
+        {
+          "year": 2005,
+          "value": 2.6918
+        },
+        {
+          "year": 2006,
+          "value": 3.5553
+        },
+        {
+          "year": 2007,
+          "value": 2.3276
+        },
+        {
+          "year": 2008,
+          "value": 4.3503
+        },
+        {
+          "year": 2009,
+          "value": 1.7711
+        },
+        {
+          "year": 2010,
+          "value": 2.9183
+        },
+        {
+          "year": 2011,
+          "value": 3.3038
+        },
+        {
+          "year": 2012,
+          "value": 1.7628
+        },
+        {
+          "year": 2013,
+          "value": 2.4499
+        },
+        {
+          "year": 2014,
+          "value": 2.4879
+        },
+        {
+          "year": 2015,
+          "value": 1.5084
+        },
+        {
+          "year": 2016,
+          "value": 1.277
+        },
+        {
+          "year": 2017,
+          "value": 1.9486
+        },
+        {
+          "year": 2018,
+          "value": 1.9114
+        },
+        {
+          "year": 2019,
+          "value": 1.6108
+        },
+        {
+          "year": 2020,
+          "value": 0.8469
+        },
+        {
+          "year": 2021,
+          "value": 2.8639
+        },
+        {
+          "year": 2022,
+          "value": 6.5941
+        },
+        {
+          "year": 2023,
+          "value": 5.597
+        },
+        {
+          "year": 2024,
+          "value": 3.1666
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 3.1666,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "exports_percent_gdp": {
       "metadata": {
@@ -99,11 +503,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 19.3706
+        },
+        {
+          "year": 2001,
+          "value": 22.1522
+        },
+        {
+          "year": 2002,
+          "value": 20.7392
+        },
+        {
+          "year": 2003,
+          "value": 19.0652
+        },
+        {
+          "year": 2004,
+          "value": 17.1688
+        },
+        {
+          "year": 2005,
+          "value": 18.2208
+        },
+        {
+          "year": 2006,
+          "value": 19.8292
+        },
+        {
+          "year": 2007,
+          "value": 20.157
+        },
+        {
+          "year": 2008,
+          "value": 20.1068
+        },
+        {
+          "year": 2009,
+          "value": 22.9221
+        },
+        {
+          "year": 2010,
+          "value": 19.7115
+        },
+        {
+          "year": 2011,
+          "value": 21.3288
+        },
+        {
+          "year": 2012,
+          "value": 21.3544
+        },
+        {
+          "year": 2013,
+          "value": 19.8481
+        },
+        {
+          "year": 2014,
+          "value": 20.9533
+        },
+        {
+          "year": 2015,
+          "value": 19.899
+        },
+        {
+          "year": 2016,
+          "value": 19.1216
+        },
+        {
+          "year": 2017,
+          "value": 21.0984
+        },
+        {
+          "year": 2018,
+          "value": 21.7146
+        },
+        {
+          "year": 2019,
+          "value": 23.9819
+        },
+        {
+          "year": 2020,
+          "value": 23.8159
+        },
+        {
+          "year": 2021,
+          "value": 21.9088
+        },
+        {
+          "year": 2022,
+          "value": 25.3707
+        },
+        {
+          "year": 2023,
+          "value": 26.6249
+        },
+        {
+          "year": 2024,
+          "value": 24.5841
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 24.5841,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "imports_percent_gdp": {
       "metadata": {
@@ -118,11 +623,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 21.87
+        },
+        {
+          "year": 2001,
+          "value": 22.4059
+        },
+        {
+          "year": 2002,
+          "value": 21.0288
+        },
+        {
+          "year": 2003,
+          "value": 21.4699
+        },
+        {
+          "year": 2004,
+          "value": 20.183
+        },
+        {
+          "year": 2005,
+          "value": 21.2494
+        },
+        {
+          "year": 2006,
+          "value": 21.9452
+        },
+        {
+          "year": 2007,
+          "value": 22.0487
+        },
+        {
+          "year": 2008,
+          "value": 22.8829
+        },
+        {
+          "year": 2009,
+          "value": 22.8638
+        },
+        {
+          "year": 2010,
+          "value": 20.8502
+        },
+        {
+          "year": 2011,
+          "value": 20.4634
+        },
+        {
+          "year": 2012,
+          "value": 21.6829
+        },
+        {
+          "year": 2013,
+          "value": 21.3558
+        },
+        {
+          "year": 2014,
+          "value": 21.4582
+        },
+        {
+          "year": 2015,
+          "value": 21.6042
+        },
+        {
+          "year": 2016,
+          "value": 21.7869
+        },
+        {
+          "year": 2017,
+          "value": 21.0649
+        },
+        {
+          "year": 2018,
+          "value": 21.8965
+        },
+        {
+          "year": 2019,
+          "value": 22.0905
+        },
+        {
+          "year": 2020,
+          "value": 20.6809
+        },
+        {
+          "year": 2021,
+          "value": 18.3663
+        },
+        {
+          "year": 2022,
+          "value": 20.4191
+        },
+        {
+          "year": 2023,
+          "value": 22.6742
+        },
+        {
+          "year": 2024,
+          "value": 22.9668
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 22.9668,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "fdi_net_inflows_percent_gdp": {
       "metadata": {
@@ -137,11 +743,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 3.5742
+        },
+        {
+          "year": 2001,
+          "value": 2.8194
+        },
+        {
+          "year": 2002,
+          "value": 3.6968
+        },
+        {
+          "year": 2003,
+          "value": 1.9181
+        },
+        {
+          "year": 2004,
+          "value": 6.9696
+        },
+        {
+          "year": 2005,
+          "value": -3.601
+        },
+        {
+          "year": 2006,
+          "value": 4.073
+        },
+        {
+          "year": 2007,
+          "value": 5.1869
+        },
+        {
+          "year": 2008,
+          "value": 4.2649
+        },
+        {
+          "year": 2009,
+          "value": 3.1026
+        },
+        {
+          "year": 2010,
+          "value": 3.0811
+        },
+        {
+          "year": 2011,
+          "value": 4.6657
+        },
+        {
+          "year": 2012,
+          "value": 3.6985
+        },
+        {
+          "year": 2013,
+          "value": 3.4335
+        },
+        {
+          "year": 2014,
+          "value": 4.2791
+        },
+        {
+          "year": 2015,
+          "value": 3.4427
+        },
+        {
+          "year": 2016,
+          "value": 3.5322
+        },
+        {
+          "year": 2017,
+          "value": 3.6081
+        },
+        {
+          "year": 2018,
+          "value": 4.2154
+        },
+        {
+          "year": 2019,
+          "value": 2.7617
+        },
+        {
+          "year": 2020,
+          "value": 1.3415
+        },
+        {
+          "year": 2021,
+          "value": 2.0072
+        },
+        {
+          "year": 2022,
+          "value": 4.0421
+        },
+        {
+          "year": 2023,
+          "value": 2.0325
+        },
+        {
+          "year": 2024,
+          "value": 3.031
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 3.031,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "population_total": {
       "metadata": {
@@ -156,11 +863,112 @@
         "chart_type": "area",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 19028802.0
+        },
+        {
+          "year": 2001,
+          "value": 19274701.0
+        },
+        {
+          "year": 2002,
+          "value": 19495210.0
+        },
+        {
+          "year": 2003,
+          "value": 19720737.0
+        },
+        {
+          "year": 2004,
+          "value": 19932722.0
+        },
+        {
+          "year": 2005,
+          "value": 20176844.0
+        },
+        {
+          "year": 2006,
+          "value": 20450966.0
+        },
+        {
+          "year": 2007,
+          "value": 20827622.0
+        },
+        {
+          "year": 2008,
+          "value": 21249199.0
+        },
+        {
+          "year": 2009,
+          "value": 21691653.0
+        },
+        {
+          "year": 2010,
+          "value": 22031750.0
+        },
+        {
+          "year": 2011,
+          "value": 22340024.0
+        },
+        {
+          "year": 2012,
+          "value": 22733465.0
+        },
+        {
+          "year": 2013,
+          "value": 23128129.0
+        },
+        {
+          "year": 2014,
+          "value": 23475686.0
+        },
+        {
+          "year": 2015,
+          "value": 23815995.0
+        },
+        {
+          "year": 2016,
+          "value": 24190907.0
+        },
+        {
+          "year": 2017,
+          "value": 24592588.0
+        },
+        {
+          "year": 2018,
+          "value": 24963258.0
+        },
+        {
+          "year": 2019,
+          "value": 25334826.0
+        },
+        {
+          "year": 2020,
+          "value": 25649248.0
+        },
+        {
+          "year": 2021,
+          "value": 25685412.0
+        },
+        {
+          "year": 2022,
+          "value": 26018721.0
+        },
+        {
+          "year": 2023,
+          "value": 26659922.0
+        },
+        {
+          "year": 2024,
+          "value": 27194286.0
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 27194286.0,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "population_growth_annual": {
       "metadata": {
@@ -175,11 +983,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 1.1445
+        },
+        {
+          "year": 2001,
+          "value": 1.284
+        },
+        {
+          "year": 2002,
+          "value": 1.1375
+        },
+        {
+          "year": 2003,
+          "value": 1.1502
+        },
+        {
+          "year": 2004,
+          "value": 1.0692
+        },
+        {
+          "year": 2005,
+          "value": 1.2173
+        },
+        {
+          "year": 2006,
+          "value": 1.3495
+        },
+        {
+          "year": 2007,
+          "value": 1.825
+        },
+        {
+          "year": 2008,
+          "value": 2.0039
+        },
+        {
+          "year": 2009,
+          "value": 2.0608
+        },
+        {
+          "year": 2010,
+          "value": 1.5557
+        },
+        {
+          "year": 2011,
+          "value": 1.3895
+        },
+        {
+          "year": 2012,
+          "value": 1.7458
+        },
+        {
+          "year": 2013,
+          "value": 1.7212
+        },
+        {
+          "year": 2014,
+          "value": 1.4916
+        },
+        {
+          "year": 2015,
+          "value": 1.4392
+        },
+        {
+          "year": 2016,
+          "value": 1.5619
+        },
+        {
+          "year": 2017,
+          "value": 1.6468
+        },
+        {
+          "year": 2018,
+          "value": 1.496
+        },
+        {
+          "year": 2019,
+          "value": 1.4775
+        },
+        {
+          "year": 2020,
+          "value": 1.2334
+        },
+        {
+          "year": 2021,
+          "value": 0.1409
+        },
+        {
+          "year": 2022,
+          "value": 1.2893
+        },
+        {
+          "year": 2023,
+          "value": 2.4345
+        },
+        {
+          "year": 2024,
+          "value": 1.9845
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 1.9845,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "urban_population_percent": {
       "metadata": {
@@ -194,11 +1103,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 85.1072
+        },
+        {
+          "year": 2001,
+          "value": 85.1481
+        },
+        {
+          "year": 2002,
+          "value": 85.2842
+        },
+        {
+          "year": 2003,
+          "value": 85.4097
+        },
+        {
+          "year": 2004,
+          "value": 85.5188
+        },
+        {
+          "year": 2005,
+          "value": 85.6191
+        },
+        {
+          "year": 2006,
+          "value": 85.7493
+        },
+        {
+          "year": 2007,
+          "value": 85.8969
+        },
+        {
+          "year": 2008,
+          "value": 86.0254
+        },
+        {
+          "year": 2009,
+          "value": 86.1278
+        },
+        {
+          "year": 2010,
+          "value": 86.2199
+        },
+        {
+          "year": 2011,
+          "value": 86.3269
+        },
+        {
+          "year": 2012,
+          "value": 86.4451
+        },
+        {
+          "year": 2013,
+          "value": 86.5741
+        },
+        {
+          "year": 2014,
+          "value": 86.7221
+        },
+        {
+          "year": 2015,
+          "value": 86.8779
+        },
+        {
+          "year": 2016,
+          "value": 87.0166
+        },
+        {
+          "year": 2017,
+          "value": 87.1281
+        },
+        {
+          "year": 2018,
+          "value": 87.2268
+        },
+        {
+          "year": 2019,
+          "value": 87.302
+        },
+        {
+          "year": 2020,
+          "value": 87.2713
+        },
+        {
+          "year": 2021,
+          "value": 87.2353
+        },
+        {
+          "year": 2022,
+          "value": 87.3343
+        },
+        {
+          "year": 2023,
+          "value": 87.4867
+        },
+        {
+          "year": 2024,
+          "value": 87.6021
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 87.6021,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "life_expectancy_birth": {
       "metadata": {
@@ -213,11 +1223,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 79.2341
+        },
+        {
+          "year": 2001,
+          "value": 79.6341
+        },
+        {
+          "year": 2002,
+          "value": 79.9366
+        },
+        {
+          "year": 2003,
+          "value": 80.239
+        },
+        {
+          "year": 2004,
+          "value": 80.4902
+        },
+        {
+          "year": 2005,
+          "value": 80.8415
+        },
+        {
+          "year": 2006,
+          "value": 81.0415
+        },
+        {
+          "year": 2007,
+          "value": 81.2927
+        },
+        {
+          "year": 2008,
+          "value": 81.3951
+        },
+        {
+          "year": 2009,
+          "value": 81.5439
+        },
+        {
+          "year": 2010,
+          "value": 81.6951
+        },
+        {
+          "year": 2011,
+          "value": 81.8951
+        },
+        {
+          "year": 2012,
+          "value": 82.0463
+        },
+        {
+          "year": 2013,
+          "value": 82.1488
+        },
+        {
+          "year": 2014,
+          "value": 82.3
+        },
+        {
+          "year": 2015,
+          "value": 82.4
+        },
+        {
+          "year": 2016,
+          "value": 82.4488
+        },
+        {
+          "year": 2017,
+          "value": 82.5
+        },
+        {
+          "year": 2018,
+          "value": 82.7488
+        },
+        {
+          "year": 2019,
+          "value": 82.9
+        },
+        {
+          "year": 2020,
+          "value": 83.2
+        },
+        {
+          "year": 2021,
+          "value": 83.3
+        },
+        {
+          "year": 2022,
+          "value": 83.2
+        },
+        {
+          "year": 2023,
+          "value": 83.0512
+        },
+        {
+          "year": 2024,
+          "value": 83.0512
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 83.0512,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "birth_rate_crude": {
       "metadata": {
@@ -232,11 +1343,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 13.0
+        },
+        {
+          "year": 2001,
+          "value": 12.7
+        },
+        {
+          "year": 2002,
+          "value": 12.8
+        },
+        {
+          "year": 2003,
+          "value": 12.6
+        },
+        {
+          "year": 2004,
+          "value": 12.3
+        },
+        {
+          "year": 2005,
+          "value": 12.8
+        },
+        {
+          "year": 2006,
+          "value": 12.9
+        },
+        {
+          "year": 2007,
+          "value": 14.1
+        },
+        {
+          "year": 2008,
+          "value": 14.0
+        },
+        {
+          "year": 2009,
+          "value": 13.9
+        },
+        {
+          "year": 2010,
+          "value": 13.7
+        },
+        {
+          "year": 2011,
+          "value": 13.6
+        },
+        {
+          "year": 2012,
+          "value": 13.7
+        },
+        {
+          "year": 2013,
+          "value": 13.3
+        },
+        {
+          "year": 2014,
+          "value": 13.2
+        },
+        {
+          "year": 2015,
+          "value": 12.9
+        },
+        {
+          "year": 2016,
+          "value": 12.9
+        },
+        {
+          "year": 2017,
+          "value": 12.6
+        },
+        {
+          "year": 2018,
+          "value": 12.6
+        },
+        {
+          "year": 2019,
+          "value": 12.1
+        },
+        {
+          "year": 2020,
+          "value": 11.5
+        },
+        {
+          "year": 2021,
+          "value": 12.1
+        },
+        {
+          "year": 2022,
+          "value": 11.6
+        },
+        {
+          "year": 2023,
+          "value": 10.8
+        },
+        {
+          "year": 2024,
+          "value": 10.7
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 10.7,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "death_rate_crude": {
       "metadata": {
@@ -251,11 +1463,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 6.7
+        },
+        {
+          "year": 2001,
+          "value": 6.6
+        },
+        {
+          "year": 2002,
+          "value": 6.8
+        },
+        {
+          "year": 2003,
+          "value": 6.6
+        },
+        {
+          "year": 2004,
+          "value": 6.5
+        },
+        {
+          "year": 2005,
+          "value": 6.4
+        },
+        {
+          "year": 2006,
+          "value": 6.4
+        },
+        {
+          "year": 2007,
+          "value": 6.7
+        },
+        {
+          "year": 2008,
+          "value": 6.7
+        },
+        {
+          "year": 2009,
+          "value": 6.5
+        },
+        {
+          "year": 2010,
+          "value": 6.5
+        },
+        {
+          "year": 2011,
+          "value": 6.6
+        },
+        {
+          "year": 2012,
+          "value": 6.6
+        },
+        {
+          "year": 2013,
+          "value": 6.4
+        },
+        {
+          "year": 2014,
+          "value": 6.6
+        },
+        {
+          "year": 2015,
+          "value": 6.6
+        },
+        {
+          "year": 2016,
+          "value": 6.6
+        },
+        {
+          "year": 2017,
+          "value": 6.5
+        },
+        {
+          "year": 2018,
+          "value": 6.3
+        },
+        {
+          "year": 2019,
+          "value": 6.7
+        },
+        {
+          "year": 2020,
+          "value": 6.3
+        },
+        {
+          "year": 2021,
+          "value": 6.7
+        },
+        {
+          "year": 2022,
+          "value": 7.3
+        },
+        {
+          "year": 2023,
+          "value": 6.875
+        },
+        {
+          "year": 2024,
+          "value": 6.884
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 6.884,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "unemployment_rate": {
       "metadata": {
@@ -270,11 +1583,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 6.288
+        },
+        {
+          "year": 2001,
+          "value": 6.747
+        },
+        {
+          "year": 2002,
+          "value": 6.375
+        },
+        {
+          "year": 2003,
+          "value": 5.933
+        },
+        {
+          "year": 2004,
+          "value": 5.399
+        },
+        {
+          "year": 2005,
+          "value": 5.036
+        },
+        {
+          "year": 2006,
+          "value": 4.785
+        },
+        {
+          "year": 2007,
+          "value": 4.381
+        },
+        {
+          "year": 2008,
+          "value": 4.242
+        },
+        {
+          "year": 2009,
+          "value": 5.565
+        },
+        {
+          "year": 2010,
+          "value": 5.214
+        },
+        {
+          "year": 2011,
+          "value": 5.083
+        },
+        {
+          "year": 2012,
+          "value": 5.225
+        },
+        {
+          "year": 2013,
+          "value": 5.663
+        },
+        {
+          "year": 2014,
+          "value": 6.078
+        },
+        {
+          "year": 2015,
+          "value": 6.055
+        },
+        {
+          "year": 2016,
+          "value": 5.711
+        },
+        {
+          "year": 2017,
+          "value": 5.592
+        },
+        {
+          "year": 2018,
+          "value": 5.345
+        },
+        {
+          "year": 2019,
+          "value": 5.143
+        },
+        {
+          "year": 2020,
+          "value": 6.394
+        },
+        {
+          "year": 2021,
+          "value": 5.022
+        },
+        {
+          "year": 2022,
+          "value": 3.728
+        },
+        {
+          "year": 2023,
+          "value": 3.668
+        },
+        {
+          "year": 2024,
+          "value": 3.942
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 3.942,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "labor_force_participation": {
       "metadata": {
@@ -289,11 +1703,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 63.282
+        },
+        {
+          "year": 2001,
+          "value": 63.444
+        },
+        {
+          "year": 2002,
+          "value": 63.508
+        },
+        {
+          "year": 2003,
+          "value": 63.715
+        },
+        {
+          "year": 2004,
+          "value": 63.577
+        },
+        {
+          "year": 2005,
+          "value": 64.509
+        },
+        {
+          "year": 2006,
+          "value": 64.85
+        },
+        {
+          "year": 2007,
+          "value": 65.275
+        },
+        {
+          "year": 2008,
+          "value": 65.564
+        },
+        {
+          "year": 2009,
+          "value": 65.502
+        },
+        {
+          "year": 2010,
+          "value": 65.48
+        },
+        {
+          "year": 2011,
+          "value": 65.514
+        },
+        {
+          "year": 2012,
+          "value": 65.245
+        },
+        {
+          "year": 2013,
+          "value": 65.025
+        },
+        {
+          "year": 2014,
+          "value": 64.787
+        },
+        {
+          "year": 2015,
+          "value": 65.076
+        },
+        {
+          "year": 2016,
+          "value": 64.952
+        },
+        {
+          "year": 2017,
+          "value": 65.248
+        },
+        {
+          "year": 2018,
+          "value": 65.804
+        },
+        {
+          "year": 2019,
+          "value": 66.088
+        },
+        {
+          "year": 2020,
+          "value": 65.028
+        },
+        {
+          "year": 2021,
+          "value": 66.147
+        },
+        {
+          "year": 2022,
+          "value": 66.89
+        },
+        {
+          "year": 2023,
+          "value": 67.023
+        },
+        {
+          "year": 2024,
+          "value": 66.719
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 66.719,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "employment_to_population_ratio": {
       "metadata": {
@@ -308,11 +1823,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 59.303
+        },
+        {
+          "year": 2001,
+          "value": 59.164
+        },
+        {
+          "year": 2002,
+          "value": 59.459
+        },
+        {
+          "year": 2003,
+          "value": 59.935
+        },
+        {
+          "year": 2004,
+          "value": 60.144
+        },
+        {
+          "year": 2005,
+          "value": 61.26
+        },
+        {
+          "year": 2006,
+          "value": 61.747
+        },
+        {
+          "year": 2007,
+          "value": 62.415
+        },
+        {
+          "year": 2008,
+          "value": 62.783
+        },
+        {
+          "year": 2009,
+          "value": 61.856
+        },
+        {
+          "year": 2010,
+          "value": 62.066
+        },
+        {
+          "year": 2011,
+          "value": 62.184
+        },
+        {
+          "year": 2012,
+          "value": 61.836
+        },
+        {
+          "year": 2013,
+          "value": 61.343
+        },
+        {
+          "year": 2014,
+          "value": 60.849
+        },
+        {
+          "year": 2015,
+          "value": 61.135
+        },
+        {
+          "year": 2016,
+          "value": 61.242
+        },
+        {
+          "year": 2017,
+          "value": 61.599
+        },
+        {
+          "year": 2018,
+          "value": 62.286
+        },
+        {
+          "year": 2019,
+          "value": 62.689
+        },
+        {
+          "year": 2020,
+          "value": 60.87
+        },
+        {
+          "year": 2021,
+          "value": 62.825
+        },
+        {
+          "year": 2022,
+          "value": 64.396
+        },
+        {
+          "year": 2023,
+          "value": 64.565
+        },
+        {
+          "year": 2024,
+          "value": 64.089
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 64.089,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "school_enrollment_primary": {
       "metadata": {
@@ -327,11 +1943,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 101.5835
+        },
+        {
+          "year": 2001,
+          "value": 101.4394
+        },
+        {
+          "year": 2002,
+          "value": 102.5345
+        },
+        {
+          "year": 2003,
+          "value": 102.8548
+        },
+        {
+          "year": 2004,
+          "value": 103.3021
+        },
+        {
+          "year": 2005,
+          "value": 103.3979
+        },
+        {
+          "year": 2006,
+          "value": 103.5626
+        },
+        {
+          "year": 2007,
+          "value": 105.423
+        },
+        {
+          "year": 2008,
+          "value": 105.2446
+        },
+        {
+          "year": 2009,
+          "value": 105.2156
+        },
+        {
+          "year": 2010,
+          "value": 105.4885
+        },
+        {
+          "year": 2011,
+          "value": 105.2749
+        },
+        {
+          "year": 2012,
+          "value": 105.6697
+        },
+        {
+          "year": 2013,
+          "value": 105.8026
+        },
+        {
+          "year": 2014,
+          "value": 105.4616
+        },
+        {
+          "year": 2015,
+          "value": 101.6655
+        },
+        {
+          "year": 2016,
+          "value": 101.1807
+        },
+        {
+          "year": 2017,
+          "value": 100.6377
+        },
+        {
+          "year": 2018,
+          "value": 100.3987
+        },
+        {
+          "year": 2019,
+          "value": 100.1997
+        },
+        {
+          "year": 2020,
+          "value": 99.9011
+        },
+        {
+          "year": 2021,
+          "value": 99.9292
+        },
+        {
+          "year": 2022,
+          "value": 99.133
+        },
+        {
+          "year": 2023,
+          "value": 99.3658
+        },
+        {
+          "year": 2024,
+          "value": 99.6071
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 99.6071,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "school_enrollment_secondary": {
       "metadata": {
@@ -346,11 +2063,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": null
+        },
+        {
+          "year": 2001,
+          "value": null
+        },
+        {
+          "year": 2002,
+          "value": null
+        },
+        {
+          "year": 2003,
+          "value": null
+        },
+        {
+          "year": 2004,
+          "value": null
+        },
+        {
+          "year": 2005,
+          "value": null
+        },
+        {
+          "year": 2006,
+          "value": null
+        },
+        {
+          "year": 2007,
+          "value": null
+        },
+        {
+          "year": 2008,
+          "value": null
+        },
+        {
+          "year": 2009,
+          "value": null
+        },
+        {
+          "year": 2010,
+          "value": null
+        },
+        {
+          "year": 2011,
+          "value": null
+        },
+        {
+          "year": 2012,
+          "value": null
+        },
+        {
+          "year": 2013,
+          "value": null
+        },
+        {
+          "year": 2014,
+          "value": null
+        },
+        {
+          "year": 2015,
+          "value": 159.1108
+        },
+        {
+          "year": 2016,
+          "value": 155.5944
+        },
+        {
+          "year": 2017,
+          "value": 153.5761
+        },
+        {
+          "year": 2018,
+          "value": 136.1055
+        },
+        {
+          "year": 2019,
+          "value": 144.0566
+        },
+        {
+          "year": 2020,
+          "value": 137.4907
+        },
+        {
+          "year": 2021,
+          "value": 135.5266
+        },
+        {
+          "year": 2022,
+          "value": 133.2773
+        },
+        {
+          "year": 2023,
+          "value": 134.0992
+        },
+        {
+          "year": 2024,
+          "value": 131.9316
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 131.9316,
+      "data_points_count": 10,
+      "coverage_percent": 40.0
     },
     "education_expenditure_gdp": {
       "metadata": {
@@ -365,11 +2183,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": null
+        },
+        {
+          "year": 2001,
+          "value": null
+        },
+        {
+          "year": 2002,
+          "value": null
+        },
+        {
+          "year": 2003,
+          "value": null
+        },
+        {
+          "year": 2004,
+          "value": null
+        },
+        {
+          "year": 2005,
+          "value": null
+        },
+        {
+          "year": 2006,
+          "value": null
+        },
+        {
+          "year": 2007,
+          "value": null
+        },
+        {
+          "year": 2008,
+          "value": null
+        },
+        {
+          "year": 2009,
+          "value": null
+        },
+        {
+          "year": 2010,
+          "value": null
+        },
+        {
+          "year": 2011,
+          "value": null
+        },
+        {
+          "year": 2012,
+          "value": null
+        },
+        {
+          "year": 2013,
+          "value": null
+        },
+        {
+          "year": 2014,
+          "value": null
+        },
+        {
+          "year": 2015,
+          "value": null
+        },
+        {
+          "year": 2016,
+          "value": null
+        },
+        {
+          "year": 2017,
+          "value": null
+        },
+        {
+          "year": 2018,
+          "value": null
+        },
+        {
+          "year": 2019,
+          "value": null
+        },
+        {
+          "year": 2020,
+          "value": null
+        },
+        {
+          "year": 2021,
+          "value": null
+        },
+        {
+          "year": 2022,
+          "value": 5.0449
+        },
+        {
+          "year": 2023,
+          "value": 4.9238
+        },
+        {
+          "year": 2024,
+          "value": null
+        }
+      ],
+      "latest_year": 2023,
+      "latest_value": 4.9238,
+      "data_points_count": 2,
+      "coverage_percent": 8.0
     },
     "literacy_rate_adult": {
       "metadata": {
@@ -384,7 +2303,108 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
+      "time_series": [
+        {
+          "year": 2000,
+          "value": null
+        },
+        {
+          "year": 2001,
+          "value": null
+        },
+        {
+          "year": 2002,
+          "value": null
+        },
+        {
+          "year": 2003,
+          "value": null
+        },
+        {
+          "year": 2004,
+          "value": null
+        },
+        {
+          "year": 2005,
+          "value": null
+        },
+        {
+          "year": 2006,
+          "value": null
+        },
+        {
+          "year": 2007,
+          "value": null
+        },
+        {
+          "year": 2008,
+          "value": null
+        },
+        {
+          "year": 2009,
+          "value": null
+        },
+        {
+          "year": 2010,
+          "value": null
+        },
+        {
+          "year": 2011,
+          "value": null
+        },
+        {
+          "year": 2012,
+          "value": null
+        },
+        {
+          "year": 2013,
+          "value": null
+        },
+        {
+          "year": 2014,
+          "value": null
+        },
+        {
+          "year": 2015,
+          "value": null
+        },
+        {
+          "year": 2016,
+          "value": null
+        },
+        {
+          "year": 2017,
+          "value": null
+        },
+        {
+          "year": 2018,
+          "value": null
+        },
+        {
+          "year": 2019,
+          "value": null
+        },
+        {
+          "year": 2020,
+          "value": null
+        },
+        {
+          "year": 2021,
+          "value": null
+        },
+        {
+          "year": 2022,
+          "value": null
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        }
+      ],
       "latest_year": null,
       "latest_value": null,
       "data_points_count": 0,
@@ -403,11 +2423,112 @@
         "chart_type": "area",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 46.7561
+        },
+        {
+          "year": 2001,
+          "value": 52.6893
+        },
+        {
+          "year": 2002,
+          "value": null
+        },
+        {
+          "year": 2003,
+          "value": null
+        },
+        {
+          "year": 2004,
+          "value": null
+        },
+        {
+          "year": 2005,
+          "value": 63.0
+        },
+        {
+          "year": 2006,
+          "value": 66.0
+        },
+        {
+          "year": 2007,
+          "value": 69.45
+        },
+        {
+          "year": 2008,
+          "value": 71.67
+        },
+        {
+          "year": 2009,
+          "value": 74.25
+        },
+        {
+          "year": 2010,
+          "value": 76.0
+        },
+        {
+          "year": 2011,
+          "value": 79.4877
+        },
+        {
+          "year": 2012,
+          "value": 79.0
+        },
+        {
+          "year": 2013,
+          "value": 83.4535
+        },
+        {
+          "year": 2014,
+          "value": 84.0
+        },
+        {
+          "year": 2015,
+          "value": 84.5605
+        },
+        {
+          "year": 2016,
+          "value": 86.54
+        },
+        {
+          "year": 2017,
+          "value": 86.545
+        },
+        {
+          "year": 2018,
+          "value": 90.0082
+        },
+        {
+          "year": 2019,
+          "value": 93.6099
+        },
+        {
+          "year": 2020,
+          "value": 94.6935
+        },
+        {
+          "year": 2021,
+          "value": 96.9722
+        },
+        {
+          "year": 2022,
+          "value": 96.1194
+        },
+        {
+          "year": 2023,
+          "value": 96.1161
+        },
+        {
+          "year": 2024,
+          "value": 96.1314
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 96.1314,
+      "data_points_count": 22,
+      "coverage_percent": 88.0
     },
     "mobile_subscriptions_per_100": {
       "metadata": {
@@ -422,11 +2543,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 44.7511
+        },
+        {
+          "year": 2001,
+          "value": 57.4839
+        },
+        {
+          "year": 2002,
+          "value": 64.6582
+        },
+        {
+          "year": 2003,
+          "value": 72.3885
+        },
+        {
+          "year": 2004,
+          "value": 82.2081
+        },
+        {
+          "year": 2005,
+          "value": 90.7636
+        },
+        {
+          "year": 2006,
+          "value": 95.9663
+        },
+        {
+          "year": 2007,
+          "value": 101.4577
+        },
+        {
+          "year": 2008,
+          "value": 103.5067
+        },
+        {
+          "year": 2009,
+          "value": 101.9143
+        },
+        {
+          "year": 2010,
+          "value": 101.6188
+        },
+        {
+          "year": 2011,
+          "value": 105.824
+        },
+        {
+          "year": 2012,
+          "value": 106.4997
+        },
+        {
+          "year": 2013,
+          "value": 107.3322
+        },
+        {
+          "year": 2014,
+          "value": 106.2062
+        },
+        {
+          "year": 2015,
+          "value": 107.6081
+        },
+        {
+          "year": 2016,
+          "value": 109.1288
+        },
+        {
+          "year": 2017,
+          "value": 107.7998
+        },
+        {
+          "year": 2018,
+          "value": 110.0331
+        },
+        {
+          "year": 2019,
+          "value": 109.7528
+        },
+        {
+          "year": 2020,
+          "value": 104.9302
+        },
+        {
+          "year": 2021,
+          "value": 105.1185
+        },
+        {
+          "year": 2022,
+          "value": 109.4692
+        },
+        {
+          "year": 2023,
+          "value": 112.5132
+        },
+        {
+          "year": 2024,
+          "value": 113.7078
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 113.7078,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "secure_internet_servers_per_million": {
       "metadata": {
@@ -441,11 +2663,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": null
+        },
+        {
+          "year": 2001,
+          "value": null
+        },
+        {
+          "year": 2002,
+          "value": null
+        },
+        {
+          "year": 2003,
+          "value": null
+        },
+        {
+          "year": 2004,
+          "value": null
+        },
+        {
+          "year": 2005,
+          "value": null
+        },
+        {
+          "year": 2006,
+          "value": null
+        },
+        {
+          "year": 2007,
+          "value": null
+        },
+        {
+          "year": 2008,
+          "value": null
+        },
+        {
+          "year": 2009,
+          "value": null
+        },
+        {
+          "year": 2010,
+          "value": 1402.7937
+        },
+        {
+          "year": 2011,
+          "value": 2171.3943
+        },
+        {
+          "year": 2012,
+          "value": 3187.8994
+        },
+        {
+          "year": 2013,
+          "value": 3505.1257
+        },
+        {
+          "year": 2014,
+          "value": 3938.5856
+        },
+        {
+          "year": 2015,
+          "value": 4574.1108
+        },
+        {
+          "year": 2016,
+          "value": 9810.2151
+        },
+        {
+          "year": 2017,
+          "value": 21552.9167
+        },
+        {
+          "year": 2018,
+          "value": 32929.1954
+        },
+        {
+          "year": 2019,
+          "value": 36763.5839
+        },
+        {
+          "year": 2020,
+          "value": 39862.7281
+        },
+        {
+          "year": 2021,
+          "value": 46481.5593
+        },
+        {
+          "year": 2022,
+          "value": 48266.9383
+        },
+        {
+          "year": 2023,
+          "value": 47565.8931
+        },
+        {
+          "year": 2024,
+          "value": 44299.3061
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 44299.3061,
+      "data_points_count": 15,
+      "coverage_percent": 60.0
     },
     "forest_area_percent": {
       "metadata": {
@@ -460,11 +2783,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 17.3005
+        },
+        {
+          "year": 2001,
+          "value": 17.2779
+        },
+        {
+          "year": 2002,
+          "value": 17.2553
+        },
+        {
+          "year": 2003,
+          "value": 17.2327
+        },
+        {
+          "year": 2004,
+          "value": 17.2101
+        },
+        {
+          "year": 2005,
+          "value": 17.1875
+        },
+        {
+          "year": 2006,
+          "value": 17.1649
+        },
+        {
+          "year": 2007,
+          "value": 17.1423
+        },
+        {
+          "year": 2008,
+          "value": 17.1197
+        },
+        {
+          "year": 2009,
+          "value": 17.0971
+        },
+        {
+          "year": 2010,
+          "value": 17.0745
+        },
+        {
+          "year": 2011,
+          "value": 17.1093
+        },
+        {
+          "year": 2012,
+          "value": 17.144
+        },
+        {
+          "year": 2013,
+          "value": 17.1788
+        },
+        {
+          "year": 2014,
+          "value": 17.2136
+        },
+        {
+          "year": 2015,
+          "value": 17.2484
+        },
+        {
+          "year": 2016,
+          "value": 17.247
+        },
+        {
+          "year": 2017,
+          "value": 17.2674
+        },
+        {
+          "year": 2018,
+          "value": 17.2877
+        },
+        {
+          "year": 2019,
+          "value": 17.3081
+        },
+        {
+          "year": 2020,
+          "value": 17.3285
+        },
+        {
+          "year": 2021,
+          "value": 17.3355
+        },
+        {
+          "year": 2022,
+          "value": 17.3426
+        },
+        {
+          "year": 2023,
+          "value": 17.3496
+        },
+        {
+          "year": 2024,
+          "value": 17.3651
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 17.3651,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "renewable_electricity_output": {
       "metadata": {
@@ -479,11 +2903,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 8.5386
+        },
+        {
+          "year": 2001,
+          "value": 8.2499
+        },
+        {
+          "year": 2002,
+          "value": 7.9326
+        },
+        {
+          "year": 2003,
+          "value": 8.5303
+        },
+        {
+          "year": 2004,
+          "value": 8.2755
+        },
+        {
+          "year": 2005,
+          "value": 8.9246
+        },
+        {
+          "year": 2006,
+          "value": 9.3394
+        },
+        {
+          "year": 2007,
+          "value": 8.7149
+        },
+        {
+          "year": 2008,
+          "value": 8.1712
+        },
+        {
+          "year": 2009,
+          "value": 7.5229
+        },
+        {
+          "year": 2010,
+          "value": 8.6155
+        },
+        {
+          "year": 2011,
+          "value": 10.3929
+        },
+        {
+          "year": 2012,
+          "value": 10.5267
+        },
+        {
+          "year": 2013,
+          "value": 13.1701
+        },
+        {
+          "year": 2014,
+          "value": 14.6169
+        },
+        {
+          "year": 2015,
+          "value": 13.3253
+        },
+        {
+          "year": 2016,
+          "value": 14.5836
+        },
+        {
+          "year": 2017,
+          "value": 15.6785
+        },
+        {
+          "year": 2018,
+          "value": 17.0971
+        },
+        {
+          "year": 2019,
+          "value": 19.7037
+        },
+        {
+          "year": 2020,
+          "value": 22.6003
+        },
+        {
+          "year": 2021,
+          "value": 26.6609
+        },
+        {
+          "year": 2022,
+          "value": null
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        }
+      ],
+      "latest_year": 2021,
+      "latest_value": 26.6609,
+      "data_points_count": 22,
+      "coverage_percent": 88.0
     },
     "renewable_energy_consumption_percent": {
       "metadata": {
@@ -498,11 +3023,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 8.4
+        },
+        {
+          "year": 2001,
+          "value": 8.4
+        },
+        {
+          "year": 2002,
+          "value": 8.7
+        },
+        {
+          "year": 2003,
+          "value": 7.2
+        },
+        {
+          "year": 2004,
+          "value": 6.7
+        },
+        {
+          "year": 2005,
+          "value": 6.7
+        },
+        {
+          "year": 2006,
+          "value": 6.8
+        },
+        {
+          "year": 2007,
+          "value": 7.0
+        },
+        {
+          "year": 2008,
+          "value": 6.8
+        },
+        {
+          "year": 2009,
+          "value": 7.1
+        },
+        {
+          "year": 2010,
+          "value": 8.2
+        },
+        {
+          "year": 2011,
+          "value": 8.3
+        },
+        {
+          "year": 2012,
+          "value": 8.3
+        },
+        {
+          "year": 2013,
+          "value": 9.2
+        },
+        {
+          "year": 2014,
+          "value": 9.3
+        },
+        {
+          "year": 2015,
+          "value": 9.4
+        },
+        {
+          "year": 2016,
+          "value": 9.6
+        },
+        {
+          "year": 2017,
+          "value": 9.9
+        },
+        {
+          "year": 2018,
+          "value": 9.8
+        },
+        {
+          "year": 2019,
+          "value": 10.3
+        },
+        {
+          "year": 2020,
+          "value": 11.2
+        },
+        {
+          "year": 2021,
+          "value": 12.3
+        },
+        {
+          "year": 2022,
+          "value": null
+        },
+        {
+          "year": 2023,
+          "value": null
+        },
+        {
+          "year": 2024,
+          "value": null
+        }
+      ],
+      "latest_year": 2021,
+      "latest_value": 12.3,
+      "data_points_count": 22,
+      "coverage_percent": 88.0
     },
     "energy_use_per_capita": {
       "metadata": {
@@ -517,11 +3143,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 5681.2289
+        },
+        {
+          "year": 2001,
+          "value": 5486.3946
+        },
+        {
+          "year": 2002,
+          "value": 5480.2346
+        },
+        {
+          "year": 2003,
+          "value": 5615.5768
+        },
+        {
+          "year": 2004,
+          "value": 5652.1304
+        },
+        {
+          "year": 2005,
+          "value": 5624.4956
+        },
+        {
+          "year": 2006,
+          "value": 5775.1168
+        },
+        {
+          "year": 2007,
+          "value": 5853.7641
+        },
+        {
+          "year": 2008,
+          "value": 5951.1929
+        },
+        {
+          "year": 2009,
+          "value": 5843.9331
+        },
+        {
+          "year": 2010,
+          "value": 5762.9436
+        },
+        {
+          "year": 2011,
+          "value": 5698.656
+        },
+        {
+          "year": 2012,
+          "value": 5533.7223
+        },
+        {
+          "year": 2013,
+          "value": 5533.3815
+        },
+        {
+          "year": 2014,
+          "value": 5407.4382
+        },
+        {
+          "year": 2015,
+          "value": 5318.6668
+        },
+        {
+          "year": 2016,
+          "value": 5216.9887
+        },
+        {
+          "year": 2017,
+          "value": 5162.4589
+        },
+        {
+          "year": 2018,
+          "value": 5086.3738
+        },
+        {
+          "year": 2019,
+          "value": 5232.8304
+        },
+        {
+          "year": 2020,
+          "value": 5160.5105
+        },
+        {
+          "year": 2021,
+          "value": 5008.2973
+        },
+        {
+          "year": 2022,
+          "value": 4943.4819
+        },
+        {
+          "year": 2023,
+          "value": 4919.8869
+        },
+        {
+          "year": 2024,
+          "value": 4999.8526
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 4999.8526,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "electricity_access_percent": {
       "metadata": {
@@ -536,11 +3263,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 100.0
+        },
+        {
+          "year": 2001,
+          "value": 100.0
+        },
+        {
+          "year": 2002,
+          "value": 100.0
+        },
+        {
+          "year": 2003,
+          "value": 100.0
+        },
+        {
+          "year": 2004,
+          "value": 100.0
+        },
+        {
+          "year": 2005,
+          "value": 100.0
+        },
+        {
+          "year": 2006,
+          "value": 100.0
+        },
+        {
+          "year": 2007,
+          "value": 100.0
+        },
+        {
+          "year": 2008,
+          "value": 100.0
+        },
+        {
+          "year": 2009,
+          "value": 100.0
+        },
+        {
+          "year": 2010,
+          "value": 100.0
+        },
+        {
+          "year": 2011,
+          "value": 100.0
+        },
+        {
+          "year": 2012,
+          "value": 100.0
+        },
+        {
+          "year": 2013,
+          "value": 100.0
+        },
+        {
+          "year": 2014,
+          "value": 100.0
+        },
+        {
+          "year": 2015,
+          "value": 100.0
+        },
+        {
+          "year": 2016,
+          "value": 100.0
+        },
+        {
+          "year": 2017,
+          "value": 100.0
+        },
+        {
+          "year": 2018,
+          "value": 100.0
+        },
+        {
+          "year": 2019,
+          "value": 100.0
+        },
+        {
+          "year": 2020,
+          "value": 100.0
+        },
+        {
+          "year": 2021,
+          "value": 100.0
+        },
+        {
+          "year": 2022,
+          "value": 100.0
+        },
+        {
+          "year": 2023,
+          "value": 100.0
+        },
+        {
+          "year": 2024,
+          "value": 100.0
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 100.0,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "electric_power_consumption_per_capita": {
       "metadata": {
@@ -555,11 +3383,112 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 10260.4462
+        },
+        {
+          "year": 2001,
+          "value": 10712.6954
+        },
+        {
+          "year": 2002,
+          "value": 10860.6165
+        },
+        {
+          "year": 2003,
+          "value": 10524.4038
+        },
+        {
+          "year": 2004,
+          "value": 10659.6079
+        },
+        {
+          "year": 2005,
+          "value": 10556.309
+        },
+        {
+          "year": 2006,
+          "value": 10597.6901
+        },
+        {
+          "year": 2007,
+          "value": 10899.9001
+        },
+        {
+          "year": 2008,
+          "value": 10718.004
+        },
+        {
+          "year": 2009,
+          "value": 10852.2389
+        },
+        {
+          "year": 2010,
+          "value": 10797.8713
+        },
+        {
+          "year": 2011,
+          "value": 10786.291
+        },
+        {
+          "year": 2012,
+          "value": 10486.5668
+        },
+        {
+          "year": 2013,
+          "value": 10298.9308
+        },
+        {
+          "year": 2014,
+          "value": 10130.098
+        },
+        {
+          "year": 2015,
+          "value": 10157.1654
+        },
+        {
+          "year": 2016,
+          "value": 10196.8479
+        },
+        {
+          "year": 2017,
+          "value": 10040.7489
+        },
+        {
+          "year": 2018,
+          "value": 10036.6707
+        },
+        {
+          "year": 2019,
+          "value": 10025.7251
+        },
+        {
+          "year": 2020,
+          "value": 9933.5856
+        },
+        {
+          "year": 2021,
+          "value": 9843.2137
+        },
+        {
+          "year": 2022,
+          "value": 9923.4317
+        },
+        {
+          "year": 2023,
+          "value": 9800.1412
+        },
+        {
+          "year": 2024,
+          "value": 9793.5647
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 9793.5647,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     },
     "agricultural_land_percent": {
       "metadata": {
@@ -574,47 +3503,148 @@
         "chart_type": "line",
         "descriptive_only": true
       },
-      "time_series": [],
-      "latest_year": null,
-      "latest_value": null,
-      "data_points_count": 0,
-      "coverage_percent": 0.0
+      "time_series": [
+        {
+          "year": 2000,
+          "value": 59.2881
+        },
+        {
+          "year": 2001,
+          "value": 59.3182
+        },
+        {
+          "year": 2002,
+          "value": 58.1857
+        },
+        {
+          "year": 2003,
+          "value": 57.2094
+        },
+        {
+          "year": 2004,
+          "value": 51.4047
+        },
+        {
+          "year": 2005,
+          "value": 53.3994
+        },
+        {
+          "year": 2006,
+          "value": 53.2786
+        },
+        {
+          "year": 2007,
+          "value": 51.8537
+        },
+        {
+          "year": 2008,
+          "value": 50.6734
+        },
+        {
+          "year": 2009,
+          "value": 50.0185
+        },
+        {
+          "year": 2010,
+          "value": 48.9921
+        },
+        {
+          "year": 2011,
+          "value": 51.5628
+        },
+        {
+          "year": 2012,
+          "value": 50.3854
+        },
+        {
+          "year": 2013,
+          "value": 48.3937
+        },
+        {
+          "year": 2014,
+          "value": 48.7384
+        },
+        {
+          "year": 2015,
+          "value": 45.3144
+        },
+        {
+          "year": 2016,
+          "value": 44.5399
+        },
+        {
+          "year": 2017,
+          "value": 48.3406
+        },
+        {
+          "year": 2018,
+          "value": 46.6581
+        },
+        {
+          "year": 2019,
+          "value": 47.1238
+        },
+        {
+          "year": 2020,
+          "value": 46.2525
+        },
+        {
+          "year": 2021,
+          "value": 47.2592
+        },
+        {
+          "year": 2022,
+          "value": 47.2592
+        },
+        {
+          "year": 2023,
+          "value": 47.2592
+        },
+        {
+          "year": 2024,
+          "value": 47.2822
+        }
+      ],
+      "latest_year": 2024,
+      "latest_value": 47.2822,
+      "data_points_count": 25,
+      "coverage_percent": 100.0
     }
   },
   "summary_metrics": {
     "gdp": {
-      "value": null,
-      "year": null,
+      "value": 1759147904508.03,
+      "year": 2024,
       "unit": "current US$",
       "format": "currency"
     },
     "gdp_per_capita": {
-      "value": null,
-      "year": null,
+      "value": 64688.1446,
+      "year": 2024,
       "unit": "current US$",
       "format": "currency"
     },
     "population": {
-      "value": null,
-      "year": null,
+      "value": 27194286.0,
+      "year": 2024,
       "unit": "people",
       "format": "number"
     },
     "life_expectancy": {
-      "value": null,
-      "year": null,
+      "value": 83.0512,
+      "year": 2024,
       "unit": "years",
       "format": "decimal"
     },
     "unemployment": {
-      "value": null,
-      "year": null,
+      "value": 3.942,
+      "year": 2024,
       "unit": "%",
       "format": "percentage"
     },
     "internet_users": {
-      "value": null,
-      "year": null,
+      "value": 96.1314,
+      "year": 2024,
       "unit": "%",
       "format": "percentage"
     }

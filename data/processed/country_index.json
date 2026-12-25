@@ -10,43 +10,43 @@
     "flag_emoji": "\ud83c\uddf5\ud83c\uddf0",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 372725338569.397,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 1483.3708,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 251269164.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 67.799,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 5.492,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 57.2528,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 95.2,
     "tracked_indicators_count": 30
   },
   {
@@ -60,43 +60,43 @@
     "flag_emoji": "\ud83c\uddee\ud83c\uddf3",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 3759774813082.04,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 2591.2758,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 1450935791.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 72.235,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 4.173,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 64.9435,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 94.5,
     "tracked_indicators_count": 30
   },
   {
@@ -110,43 +110,43 @@
     "flag_emoji": "\ud83c\udde7\ud83c\udde9",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 450119432068.852,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 2593.4161,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 173562364.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 74.93,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 3.635,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 53.4217,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 94.3,
     "tracked_indicators_count": 30
   },
   {
@@ -160,43 +160,43 @@
     "flag_emoji": "\ud83c\uddf1\ud83c\uddf0",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 99616111265.6074,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 4545.3601,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 21916000.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 77.672,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 4.239,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 49.9,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 92.1,
     "tracked_indicators_count": 30
   },
   {
@@ -210,43 +210,43 @@
     "flag_emoji": "\ud83c\uddf3\ud83c\uddf5",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 43298911699.9284,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 1460.2824,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 29651054.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 70.636,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 10.5,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 46.3219,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 92.8,
     "tracked_indicators_count": 30
   },
   {
@@ -260,43 +260,43 @@
     "flag_emoji": "\ud83c\udde6\ud83c\uddea",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 580959159100.768,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 52879.8477,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 10986400.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 83.069,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 2.16,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 100.0,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 87.1,
     "tracked_indicators_count": 30
   },
   {
@@ -310,43 +310,43 @@
     "flag_emoji": "\ud83c\uddf8\ud83c\udde6",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 1254140800000.0,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 35527.7862,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 35300280.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 78.982,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 3.518,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 100.0,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 90.8,
     "tracked_indicators_count": 30
   },
   {
@@ -360,43 +360,43 @@
     "flag_emoji": "\ud83c\uddec\ud83c\udde7",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 3712801461775.17,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 53590.4716,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 69281000.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 81.3869,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 4.361,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 95.4721,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 94.0,
     "tracked_indicators_count": 30
   },
   {
@@ -410,43 +410,43 @@
     "flag_emoji": "\ud83c\uddfa\ud83c\uddf8",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 29298013000000.0,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 86169.6642,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 340003797.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 78.8902,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 4.022,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 94.6938,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 88.8,
     "tracked_indicators_count": 30
   },
   {
@@ -460,43 +460,43 @@
     "flag_emoji": "\ud83c\udde8\ud83c\udde6",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 2270076189683.46,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 55015.7067,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 41262329.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 82.108,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 6.351,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 94.3533,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 92.8,
     "tracked_indicators_count": 30
   },
   {
@@ -510,43 +510,43 @@
     "flag_emoji": "\ud83c\udde9\ud83c\uddea",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 4748338173578.12,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 56855.0273,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 83516593.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 80.7927,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 3.4,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 93.5,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 93.2,
     "tracked_indicators_count": 30
   },
   {
@@ -560,43 +560,43 @@
     "flag_emoji": "\ud83c\uddeb\ud83c\uddf7",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 3177042334047.97,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 46194.0873,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 68775952.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 82.9805,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 7.4,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 88.6538,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 92.1,
     "tracked_indicators_count": 30
   },
   {
@@ -610,43 +610,43 @@
     "flag_emoji": "\ud83c\uddef\ud83c\uddf5",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 4190008188358.57,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 33797.1014,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 123975371.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 84.0363,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 2.5,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 85.5415,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 90.7,
     "tracked_indicators_count": 30
   },
   {
@@ -660,43 +660,43 @@
     "flag_emoji": "\ud83c\udde6\ud83c\uddfa",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 1759147904508.03,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 64688.1446,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 27194286.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 83.0512,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 3.942,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 96.1314,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 89.1,
     "tracked_indicators_count": 30
   },
   {
@@ -710,43 +710,43 @@
     "flag_emoji": "\ud83c\udde8\ud83c\uddf3",
     "summary_metrics": {
       "gdp": {
-        "value": null,
-        "year": null,
+        "value": 18729668435848.0,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "gdp_per_capita": {
-        "value": null,
-        "year": null,
+        "value": 13293.1162,
+        "year": 2024,
         "unit": "current US$",
         "format": "currency"
       },
       "population": {
-        "value": null,
-        "year": null,
+        "value": 1408975000.0,
+        "year": 2024,
         "unit": "people",
         "format": "number"
       },
       "life_expectancy": {
-        "value": null,
-        "year": null,
+        "value": 78.017,
+        "year": 2024,
         "unit": "years",
         "format": "decimal"
       },
       "unemployment": {
-        "value": null,
-        "year": null,
+        "value": 4.59,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       },
       "internet_users": {
-        "value": null,
-        "year": null,
+        "value": 92.0,
+        "year": 2024,
         "unit": "%",
         "format": "percentage"
       }
     },
-    "coverage_percent": 0.0,
+    "coverage_percent": 89.3,
     "tracked_indicators_count": 30
   }
 ]
